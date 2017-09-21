@@ -12,9 +12,9 @@ In broader terms, the
 + of 
 
 “fitness for purpose” refers to the satisfaction of requirements. But what are requirements? Requirements, also called user stories in today’s Agile terms, can be categorized as functional and non-functional. For example, the ability to print on an HP Inkjet 2330 printer is a functional requirement. However, just because the software has a certain function or a 
-1.user 
-2.can 
-3.complete a task 
+1. user 
+2. can 
+3. complete a task 
 
 using the software, does not mean that the software is of good quality. 
 
