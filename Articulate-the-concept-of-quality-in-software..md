@@ -1,5 +1,5 @@
 # Definition of Software Quality – What is Software Quality?
-Software quality is an abstract concept. Its presence can be difficult to define, but its absence can be easy to see instantly. Thus, in the quest for improving software quality, we must first understand what it is. Wikipedia describes software quality as follows:
+Software quality is an abstract concept. Its presence can be difficult to define, but its absence can be easy to see instantly. Thus, in the quest for improving software quality, we must first understand what it is. [Wikipedia](http://en.wikipedia.org/wiki/Software_quality) describes software quality as follows:
 
 “In the context of software engineering, software quality measures how well software is designed (quality of design), and how well the software conforms to that design (quality of conformance). It is often described as the ‘fitness for purpose’ of a piece of software.”
 
